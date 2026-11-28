@@ -46,7 +46,7 @@ public class PlanService {
     /** Usuarios con una verificación en curso: evita procesar dos veces el mismo envío. */
     private final Set<Long> enCurso = ConcurrentHashMap.newKeySet();
 
-    @Value("${cicam.plan.premium.precio:19.90}")
+    @Value("${cicam.plan.premium.precio:48.75}")
     private BigDecimal precioPremium;
 
     /** Días de la prueba gratuita de Premium (una sola vez por familiar). 0 la desactiva. */
