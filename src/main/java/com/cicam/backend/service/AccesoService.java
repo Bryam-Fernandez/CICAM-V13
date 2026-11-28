@@ -21,7 +21,7 @@ import org.springframework.web.server.ResponseStatusException;
 public class AccesoService {
 
     /** Integrantes por grupo SIN contar al adulto mayor (que va aparte): el creador familiar + 1 más. */
-    public static final int LIMITE_GRATUITO = 2;
+    public static final int LIMITE_GRATUITO = 3;
     public static final int LIMITE_PREMIUM = 15;
 
     private final UsuarioRepository usuarios;
